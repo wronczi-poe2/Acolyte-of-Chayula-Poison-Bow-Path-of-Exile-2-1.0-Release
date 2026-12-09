@@ -1,25 +1,22 @@
-# Path of Exile 2 (Patch 1.0) — Interactive Non-Crit Build Playbooks (EN)
+# Acolyte of Chayula — Poison Bow (Path of Exile 2 • Patch 1.0)
 
-**Live Site (GitHub Pages):**  
+**Live Interactive Guide (GitHub Pages):**  
 https://wronczi-poe2.github.io/Acolyte-of-Chayula-Poison-Bow-Path-of-Exile-2-1.0-Release/
 
-Complete Act-by-Act League Starter → Uber Endgame interactive playbooks built for **Path of Exile 2 Patch 1.0 (Conquerors of Wraeclast)**.  
-Every passive skill tree node, item prefix/suffix pool, unique roll, rune value, resistance cap budget, and vendor/Waystone regex is audited against official Patch 1.0 notes, **PoE2DB**, and **poe2.re** syntax.
+**Printable 12-Page PDF (EN):**  
+[`Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf`](./Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf)
+
+Complete Act-by-Act League Starter → Chaos Inoculation (CI) Uber Endgame interactive playbook for **Monk — Acolyte of Chayula (100% Non-Crit Poison Bow)** in **Path of Exile 2 Patch 1.0 (Conquerors of Wraeclast)**.
 
 ---
 
-## Included Playbooks (100% English)
+## What's Inside
 
-| Build | Ascendancy | Interactive Web Guide | Printable 12-Page PDF |
-| :--- | :--- | :--- | :--- |
-| **Poison Bow (Non-Crit → CI Endgame)** | Monk — Acolyte of Chayula | [Open Chayula Guide](https://wronczi-poe2.github.io/Acolyte-of-Chayula-Poison-Bow-Path-of-Exile-2-1.0-Release/chayula/) | [`chayula/Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf`](./chayula/Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf) |
-| **Permafrost Bolts + Pin (Non-Crit Trade)** | Mercenary — Tactician | [Open Tactician Guide](https://wronczi-poe2.github.io/Acolyte-of-Chayula-Poison-Bow-Path-of-Exile-2-1.0-Release/tactician/) | [`tactician/Path_of_Exile_2_1.0_Tactician_Permafrost_Pin_LeagueStarter_EN.pdf`](./tactician/Path_of_Exile_2_1.0_Tactician_Permafrost_Pin_LeagueStarter_EN.pdf) |
-
-### Key Highlights
-- **Interactive Zoomable GGG Passive Trees:** Full Weapon Set 1 / Weapon Set 2 allocations (0 Crit, 0 Mastery).
-- **Patch 1.0 Audited Gear & Suffix/Prefix Pools:** Accurate 1.0 bow, quiver, crossbow, helmet, amulet, ring, and rune modifiers.
-- **Verified Resistance Cap Budgets:** Full 75/75/75% Elemental + Chaos/CI calculations across Early Maps, Mid-Maps, and Endgame (including -60% endgame penalty).
-- **Copy-Paste `poe2.re` Regexes:** Act 1–6 vendor search strings and anti-brick / CI-safe Waystone filters.
+- **Zero-Respec League Start:** Lvl 1–14 Lightning Arrow (100% AS in 1.0) + Lightning Rod → smooth Lvl 14 transition into Toxic Growth + Poisonburst Arrow.
+- **Interactive Zoomable GGG Passive Skill Tree:** 103 Shared + 17 Weapon Set I (Clear) / 17 Weapon Set II (Boss/Remnants) = 120/123 pts (**0 Crit, 0 Mastery shortcuts**).
+- **Patch 1.0 Audited Gear & Affix Pools:** Verified against PoE2DB and Patch 1.0 notes (+4 Bow, +1 Toxic Quiver with no removed T1 flat ele, Cyclonic Alloy helmet suffix, 2P+2S Absent Amulet, Ming's Heart, Headhunter / Mageblood / Ingenuity).
+- **Full Resistance Cap Budgets:** 75/75/75% Elemental + 85% Chaos (Chayula's Gift) → CI Endgame with permanent 20% flat Physical Damage Reduction (even under -60% penalty).
+- **Copy-Paste `poe2.re` Regexes & FilterBlade Setup:** Act 1–6 vendor strings and CI-safe Waystone filters.
 
 ---
 
@@ -33,17 +30,12 @@ Every passive skill tree node, item prefix/suffix pool, unique roll, rune value,
 
 ---
 
-## Repository Structure
+## Repository Contents
 
 ```text
 .
 ├── .nojekyll
-├── index.html                                                           # Main English Hub
-├── README.md
-├── chayula/
-│   ├── index.html                                                       # Interactive Chayula Poison Bow Guide (EN)
-│   └── Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf      # 12-Page Printable PDF (EN)
-└── tactician/
-    ├── index.html                                                       # Interactive Tactician Permafrost Pin Guide (EN)
-    └── Path_of_Exile_2_1.0_Tactician_Permafrost_Pin_LeagueStarter_EN.pdf # 12-Page Printable PDF (EN)
+├── index.html                                                       # Interactive Acolyte of Chayula Poison Bow Guide (EN)
+├── Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf      # 12-Page Printable PDF (EN)
+└── README.md
 ```
