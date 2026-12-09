@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Path of Exile 2 (Patch 1.0) — Interactive Non-Crit Build Playbooks</title>
+  <meta name="description" content="Path of Exile 2 Patch 1.0 (Conquerors of Wraeclast) Act-by-Act interactive League Starter to Uber Endgame guides: Acolyte of Chayula Poison Bow & Tactician Permafrost Pin (100% Non-Crit, PoE2DB audited, verified poe2.re regexes)." />
+  <meta property="og:title" content="Path of Exile 2 (Patch 1.0) — Interactive Build Playbooks" />
+  <meta property="og:description" content="Complete 100% Non-Crit Patch 1.0 Playbooks with interactive zoomable GGG Passive Skill Trees, verified poe2.re regexes, Resistance Cap Calculators & 12-Page PDFs." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root, html[data-theme="dark"] {
+      --bg: #0b0f17;
+      --card: #121826;
+      --card2: #0f1522;
+      --border: #253047;
+      --fg: #f1f5f9;
+      --muted: #94a3b8;
+      --gold: #eab308;
+      --cyan: #38bdf8;
+      --emerald: #10b981;
+    }
+    html[data-theme="light"] {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --card2: #f1f5f9;
+      --border: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --gold: #b45309;
+      --cyan: #0284c7;
+      --emerald: #059669;
+    }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+    <!-- HEADER -->
+    <header class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 sm:p-8 space-y-4">
+      <div class="flex flex-wrap items-start justify-between gap-4">
+        <div class="space-y-2 max-w-3xl">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider">
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--gold)] text-[var(--gold)]">Patch 1.0 • Conquerors of Wraeclast</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--emerald)] text-[var(--emerald)]">100% PoE2DB &amp; poe2.re Audited</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--cyan)] text-[var(--cyan)]">100% Non-Crit</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[var(--fg)]">
+            Path of Exile 2 — Patch 1.0 Build Playbooks
+          </h1>
+          <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed">
+            Act-by-Act League Starter to Uber Endgame interactive guides built for Path of Exile 2 Patch 1.0.
+            Every passive tree node, item prefix/suffix pool, rune roll, resistance budget, and copy-paste vendor/Waystone regex is audited against official Patch 1.0 notes, PoE2DB, and poe2.re syntax.
+          </p>
+        </div>
+        <button onclick="toggleTheme()"
+          class="shrink-0 px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card2)] text-xs font-medium text-[var(--fg)] hover:border-[var(--gold)] transition-colors">
+          Light / Dark
+        </button>
+      </div>
+    </header>
+
+    <!-- BUILD CARDS -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- CHAYULA CARD -->
+      <article class="rounded-2xl border border-[var(--gold)]/60 bg-[var(--card)] p-6 flex flex-col justify-between gap-5">
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-[var(--gold)]">Monk • Acolyte of Chayula</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border border-[var(--emerald)] text-[var(--emerald)]">SSF / Trade • S-Tier</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold text-[var(--fg)]">Poison Bow — League Starter → CI Endgame</h2>
+          <p class="text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+            Zero-respec Act 1 launch (<strong class="text-[var(--fg)]">Lvl 1–14 Lightning Arrow + Rod → Lvl 14 Toxic Growth + Poisonburst</strong>), scaling into 4s Poison + separate Necrotic Gas Arrow, <strong class="text-[var(--fg)]">Chaos Inoculation (20% flat Phys DR via Chayula’s Gift)</strong>, Archon of Chayula, and Headhunter / Mageblood + Absent Amulet.
+          </p>
+          <ul class="text-xs text-[var(--muted)] space-y-1.5 pt-1 list-disc pl-4">
+            <li><strong class="text-[var(--fg)]">Interactive GGG Tree:</strong> 103 Shared + 17 WS1 / 17 WS2 (0 Crit, 0 Mastery)</li>
+            <li><strong class="text-[var(--fg)]">Audited 1.0 Gear:</strong> +4 Bow / +1 Toxic Quiver / Cyclonic Alloy Helmet Suffix / 2P+2S Absent Amulet</li>
+            <li><strong class="text-[var(--fg)]">Resistance Budgets:</strong> 75/75/75% Ele + 85% Chaos → CI Immune (capped even at -60%!)</li>
+            <li><strong class="text-[var(--fg)]">Verified poe2.re Regexes:</strong> Act 1–6 Vendors + CI-Safe Waystone Filter</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-2.5 pt-2 border-t border-[var(--border)]">
+          <a href="./chayula/"
+            class="flex-1 text-center px-4 py-2.5 rounded-xl bg-[var(--gold)] text-[#0b0f17] text-sm font-bold hover:opacity-90 transition-opacity">
+            Open Interactive Guide →
+          </a>
+          <a href="./chayula/Path_of_Exile_2_1.0_Chayula_Poison_Bow_LeagueStarter_EN.pdf" download
+            class="px-4 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--card2)] text-xs sm:text-sm font-semibold text-[var(--fg)] hover:border-[var(--gold)] transition-colors">
+            12-Page PDF (EN)
+          </a>
+        </div>
+      </article>
+
+      <!-- TACTICIAN CARD -->
+      <article class="rounded-2xl border border-[var(--cyan)]/60 bg-[var(--card)] p-6 flex flex-col justify-between gap-5">
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-[var(--cyan)]">Mercenary • Tactician</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border border-[var(--emerald)] text-[var(--emerald)]">Trade League • S+ Tier</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold text-[var(--fg)]">Permafrost Bolts + Pin — Trade Playbook</h2>
+          <p class="text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+            Best-of-both-worlds hybrid combining smooth Permafrost + Fragmentation Rounds leveling with <strong class="text-[var(--fg)]">Tactician’s A Solid Plan (50% less Spirit)</strong>, <strong class="text-[var(--fg)]">3× Freeze &amp; Pin Shatter on Unique Bosses</strong>, Constricting Command (-4 cap), Morior Invictus, and 5–7 live buffs.
+          </p>
+          <ul class="text-xs text-[var(--muted)] space-y-1.5 pt-1 list-disc pl-4">
+            <li><strong class="text-[var(--fg)]">Interactive GGG Tree:</strong> 96 Shared + 22 WS1 / 21 WS2 (0 Crit, 0 Mastery)</li>
+            <li><strong class="text-[var(--fg)]">Audited 1.0 Gear:</strong> Construct → Bleak → Desolate (+1 Bolt, +5 Proj MAX) • The Pandemonius / Yoke / 2P+2S Absent</li>
+            <li><strong class="text-[var(--fg)]">Resistance Budgets:</strong> 75/75/75/75% Res across Early Maps, Ingenuity 30% &amp; Headhunter/Mageblood (even at -60%!)</li>
+            <li><strong class="text-[var(--fg)]">Verified poe2.re Regexes:</strong> Act 1–6 Crossbow Vendors + Anti-Brick Waystone Filter</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-2.5 pt-2 border-t border-[var(--border)]">
+          <a href="./tactician/"
+            class="flex-1 text-center px-4 py-2.5 rounded-xl bg-[var(--cyan)] text-[#082f49] text-sm font-bold hover:opacity-90 transition-opacity">
+            Open Interactive Guide →
+          </a>
+          <a href="./tactician/Path_of_Exile_2_1.0_Tactician_Permafrost_Pin_LeagueStarter_EN.pdf" download
+            class="px-4 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--card2)] text-xs sm:text-sm font-semibold text-[var(--fg)] hover:border-[var(--cyan)] transition-colors">
+            12-Page PDF (EN)
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ESSENTIAL POE 2 TOOLS -->
+    <section class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold text-[var(--fg)]">Essential Path of Exile 2 (Patch 1.0) Tools</h2>
+          <p class="text-xs text-[var(--muted)] mt-0.5">Bookmark these community tools alongside both Playbooks for league launch, stash regexes, loot filters, and crafting checks.</p>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+        <a href="https://poe2.re/" target="_blank" rel="noopener noreferrer"
+          class="rounded-xl border border-[var(--border)] bg-[var(--card2)] p-3.5 hover:border-[var(--gold)] transition-colors block">
+          <div class="font-bold text-[var(--gold)] text-sm">poe2.re ↗</div>
+          <div class="text-[var(--muted)] mt-1">PoE 2 Regex Builder for Vendors, Waystones, Tablets, Relics &amp; Crafting</div>
+        </a>
+        <a href="https://www.filterblade.xyz/?game=Poe2" target="_blank" rel="noopener noreferrer"
+          class="rounded-xl border border-[var(--border)] bg-[var(--card2)] p-3.5 hover:border-[var(--gold)] transition-colors block">
+          <div class="font-bold text-[var(--gold)] text-sm">FilterBlade (PoE 2) ↗</div>
+          <div class="text-[var(--muted)] mt-1">NeverSink’s 1.0 Loot Filter customizer with 1-click GGG account sync</div>
+        </a>
+        <a href="https://poe2db.tw/us/" target="_blank" rel="noopener noreferrer"
+          class="rounded-xl border border-[var(--border)] bg-[var(--card2)] p-3.5 hover:border-[var(--cyan)] transition-colors block">
+          <div class="font-bold text-[var(--cyan)] text-sm">PoE2DB (1.0) ↗</div>
+          <div class="text-[var(--muted)] mt-1">Full Prefix/Suffix modifier pools, Uniques, Runes, Gems &amp; Waystones</div>
+        </a>
+        <a href="https://poe2.ninja/" target="_blank" rel="noopener noreferrer"
+          class="rounded-xl border border-[var(--border)] bg-[var(--card2)] p-3.5 hover:border-[var(--cyan)] transition-colors block">
+          <div class="font-bold text-[var(--cyan)] text-sm">poe2.ninja ↗</div>
+          <div class="text-[var(--muted)] mt-1">Live currency exchange rates, Unique prices &amp; ladder build snapshots</div>
+        </a>
+        <a href="https://www.pathofexile.com/trade2" target="_blank" rel="noopener noreferrer"
+          class="rounded-xl border border-[var(--border)] bg-[var(--card2)] p-3.5 hover:border-[var(--emerald)] transition-colors block">
+          <div class="font-bold text-[var(--emerald)] text-sm">PoE 2 Trade ↗</div>
+          <div class="text-[var(--muted)] mt-1">Official Grinding Gear Games Path of Exile 2 Trade marketplace</div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="pt-4 border-t border-[var(--border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-[var(--muted)]">
+      <div>Path of Exile 2 — Patch 1.0 (Conquerors of Wraeclast) • 100% Non-Crit Build Playbooks</div>
+      <div>English Edition • Audited against PoE2DB, Official 1.0 Notes &amp; poe2.re</div>
+    </footer>
+  </div>
+  <script>
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+    }
+  </script>
+</body>
+</html>
